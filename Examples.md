@@ -1,0 +1,5 @@
+## Configuring paths
+
+### CLI
+
+### GUI
