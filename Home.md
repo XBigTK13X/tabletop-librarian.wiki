@@ -11,8 +11,8 @@ VAS - Vassal
 
 |Feature|CLI|GUI|
 |----|----|----|
-|Show mods|✅|❌|
-|Show backups|✅|❌|
+|Show mods|✅|✅|
+|Show backups|✅|✅|
 |Show saves|❌|❌|
 |Download assets|✅|❌|
 |Backup mod|✅|❌|
